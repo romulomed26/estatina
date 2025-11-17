@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Calculadora para Uso de Estatinas</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body class="light">
+<div id="watermark"></div>
+
+<button id="toggleTheme" class="toggle-btn">Alternar Tema</button>
+
+<div class="container">
+  <h1>Calculadora para Uso de Estatinas</h1>
+
+  <label>LDL atual do paciente (mg/dL)</label>
+  <input id="ldlInput" type="number" placeholder="Ex: 160"/>
+
+  <label>Selecione o risco cardiovascular</label>
+  <select id="riscoSelect">
+    <option value="">-- Selecione --</option>
+    <option value="115">Risco Baixo (meta < 115 mg/dL)</option>
+    <option value="100">Risco Intermediário (meta < 100 mg/dL)</option>
+    <option value="70">Risco Alto (meta < 70 mg/dL)</option>
+    <option value="50">Risco Muito Alto (meta < 50 mg/dL)</option>
+    <option value="40">Risco Extremo (meta < 40 mg/dL)</option>
+  </select>
+
+  <h2>Resultado</h2>
+  <p id="resultado"></p>
+
+</div>
+
+<div class="container">
+  <h2>Tratamento Sugerido</h2>
+  <p id="tratamentoTexto"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
